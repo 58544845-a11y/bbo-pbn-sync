@@ -1,0 +1,4 @@
+# BBO PBN to Feishu Bitable
+# BBO桥牌比赛结果同步到飞书多维表格
+
+requests>=2.28.0
